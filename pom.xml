@@ -13,6 +13,26 @@
         <maven.compiler.target>25</maven.compiler.target>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     </properties>
+    <dependencies>
+        <!-- Source: https://mvnrepository.com/artifact/org.springframework/spring-core -->
+        <!-- Spring core dependency foundation of spring project -->
+        <dependency>
+            <groupId>org.springframework</groupId>
+            <artifactId>spring-core</artifactId>
+            <version>7.0.6</version>
+            <scope>compile</scope>
+        </dependency>
+        <!-- Source: https://mvnrepository.com/artifact/org.springframework/spring-context -->
+        <!-- Spring context-->
+        <dependency>
+            <groupId>org.springframework</groupId>
+            <artifactId>spring-context</artifactId>
+            <version>7.0.6</version>
+            <scope>compile</scope>
+        </dependency>
+    </dependencies>
 
 </project>
-<!-- pom.xml is file help to handle all the dependency project needed for maven-->
+<!-- pom.xml is file help to handle all the dependency of project using maven-->
+<!-- Before MAVEN it was ZAR file -->
+<!-- Now just need to add dependency with help of MAVEN it will attach the ZAR file for you -->
